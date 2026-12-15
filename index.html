@@ -55,6 +55,7 @@ function label(it){
   return s+(it.time?' '+it.time:'');
 }
 function renderMemos(list){var box=document.getElementById('items');box.innerHTML='';list.forEach(function(it){
+  var d=document.createElement('div');d.className='item';
   var lab=label(it);
   d.innerHTML='<span class="dot"></span><span class="txt"></span><span class="tag"></span>';
   d.querySelector('.txt').textContent=it.text;
